@@ -1,0 +1,5 @@
+[93m[19:42:45] Dato no numérico ignorado en bodega/zona1/sensor01/temperatura: 'abc'[0m
+[96m[19:42:45] TCP evento entregado: zona1 alerta=alarma[0m
+[96m[19:42:45] TCP evento entregado: zona1 aspersor=abierto[0m
+[96m[19:42:45] TCP evento entregado: zona1 nodo=online[0m
+{'udp': 4, 'tcp_ok': 3, 'tcp_reint': 0}

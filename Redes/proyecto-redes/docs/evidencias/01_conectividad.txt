@@ -1,0 +1,5 @@
+$ python verificar_red.py
+Verificando servidor central en 127.0.0.1
+  TCP   5006  ABIERTO   1 ms
+  UDP   5005  ABIERTO   0 ms
+  HTTP  8080  ABIERTO   HTTP 200

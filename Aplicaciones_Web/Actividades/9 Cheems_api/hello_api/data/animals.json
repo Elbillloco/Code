@@ -16,5 +16,17 @@
     "name": "Perro",
     "species": "Perro",
     "description": "Guau"
+  },
+  {
+    "id": 0,
+    "name": "",
+    "species": "",
+    "description": ""
+  },
+  {
+    "id": 0,
+    "name": "",
+    "species": "",
+    "description": ""
   }
 ]

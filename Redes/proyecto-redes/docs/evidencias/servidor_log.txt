@@ -1,0 +1,39 @@
+[19:42:34] UDP  -                     escuchando en 0.0.0.0:5005
+[19:42:34] TCP  -                     escuchando en 0.0.0.0:5006
+[19:42:34] HTTP -                     panel en http://127.0.0.1:8080/
+[19:42:36] UDP  127.0.0.1:41495       nuevo origen de datos
+[19:42:36] TCP  127.0.0.1:48764       conexión abierta
+[19:42:36] TCP  127.0.0.1:48764       conexión cerrada
+[19:42:36] UDP  127.0.0.1:53951       zona1 seq=1 desordenado
+[19:42:36] UDP  127.0.0.1:53951       zona1 seq=10 hueco de 2
+[19:42:36] UDP  127.0.0.1:53951       zona1 seq=9 desordenado
+[19:42:36] UDP  127.0.0.1:53951       zona1 seq=12 hueco de 1
+[19:42:36] UDP  127.0.0.1:53951       zona1 seq=11 desordenado
+[19:42:36] UDP  127.0.0.1:53951       zona1 seq=15 hueco de 1
+[19:42:36] UDP  127.0.0.1:53951       zona1 seq=14 desordenado
+[19:42:36] UDP  127.0.0.1:53951       zona1 seq=19 hueco de 1
+[19:42:36] UDP  127.0.0.1:53951       zona1 seq=21 hueco de 1
+[19:42:36] UDP  127.0.0.1:53951       zona1 seq=20 desordenado
+[19:42:36] UDP  127.0.0.1:53951       zona1 seq=23 hueco de 1
+[19:42:37] UDP  127.0.0.1:53951       zona1 seq=30 hueco de 2
+[19:42:37] UDP  127.0.0.1:53951       zona1 seq=33 hueco de 1
+[19:42:37] UDP  127.0.0.1:53951       zona1 seq=32 desordenado
+[19:42:37] UDP  127.0.0.1:53951       zona1 seq=39 hueco de 1
+[19:42:37] UDP  127.0.0.1:53951       zona1 seq=38 desordenado
+[19:42:37] TCP  127.0.0.1:59322       conexión abierta
+[19:42:37] TCP  127.0.0.1:59322       conexión cerrada
+[19:42:45] TCP  127.0.0.1:59332       conexión abierta
+[19:42:45] TCP  127.0.0.1:59332       conexión cerrada
+[19:42:45] TCP  127.0.0.1:59340       conexión abierta
+[19:42:45] TCP  127.0.0.1:59340       conexión cerrada
+[19:42:45] TCP  127.0.0.1:59356       conexión abierta
+[19:42:45] TCP  127.0.0.1:59356       conexión cerrada
+[19:42:45] TCP  127.0.0.1:59370       conexión abierta
+[19:42:45] TCP  127.0.0.1:59370       conexión cerrada
+[19:42:46] TCP  127.0.0.1:59384       conexión abierta
+[19:42:46] TCP  127.0.0.1:59384       conexión cerrada
+[19:42:47] HTTP 127.0.0.1:58672       "GET / HTTP/1.1" 200 -
+[19:42:47] HTTP 127.0.0.1:58674       "GET /api/estado HTTP/1.1" 200 -
+[19:42:47] HTTP 127.0.0.1:58684       "GET /api/red HTTP/1.1" 200 -
+[19:42:49] HTTP 127.0.0.1:58692       "GET /api/estado HTTP/1.1" 200 -
+[19:42:49] HTTP 127.0.0.1:58708       "GET /api/red HTTP/1.1" 200 -

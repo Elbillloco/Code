@@ -1,0 +1,37 @@
+$ python cliente_http.py estado
+HTTP 200
+{
+  "zona1": {
+    "temperatura": 26.0,
+    "humedad": 55.8,
+    "ultima_lectura": "2026-12-06 19:40:59",
+    "seq": 40,
+    "origen": "127.0.0.1:52323",
+    "nivel": "alarma"
+  }
+}
+$ python cliente_http.py lecturas -n 2
+HTTP 200
+[
+  {
+    "id": 32,
+    "fecha": "2026-12-06 19:40:59",
+    "zona": "zona1",
+    "temperatura": 25.8,
+    "humedad": 55.1,
+    "seq": 38,
+    "origen": "127.0.0.1:52323"
+  },
+  {
+    "id": 31,
+    "fecha": "2026-12-06 19:40:59",
+    "zona": "zona1",
+    "temperatura": 26.0,
+$ python cliente_http.py comando abrir
+HTTP 200
+{
+  "ok": true,
+  "resultado": "registrado (sin broker)"
+}
+$ python cliente_http.py comando abrir --token mala
+HTTP 401: {"ok": false, "error": "token inv\u00e1lido"}

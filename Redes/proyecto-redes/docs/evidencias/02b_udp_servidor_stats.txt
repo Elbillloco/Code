@@ -1,0 +1,15 @@
+$ python cliente_tcp.py red   # contadores del servidor tras la prueba UDP
+{
+  "udp_recibidos": 44,
+  "udp_invalidos": 0,
+  "udp_perdidos": 5,
+  "udp_desordenados": 7,
+  "udp_duplicados": 5,
+  "tcp_conexiones": 3,
+  "tcp_mensajes": 2,
+  "tcp_errores": 0,
+  "http_peticiones": 0,
+  "segundos_activo": 10,
+  "udp_pct_perdida": 10.2
+}
+Datagramas que el cliente decidió perder: 5

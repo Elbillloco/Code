@@ -1,0 +1,36 @@
+[19:56:23] Simulación virtual: umbrales alerta=29 °C, alarma=32 °C · panel: http://127.0.0.1:8080/
+[19:56:23] zona1: aspersor CERRADO
+[19:56:23] zona1: escenario 'ciclo'
+[19:56:23] zona2: aspersor CERRADO
+[19:56:23] zona2: escenario 'alerta'
+[19:56:23] zona3: aspersor CERRADO
+[19:56:23] zona3: escenario 'desconexion'
+[19:56:23] Comandos: zonaN fuego|alerta|normal|caer|volver · estado · salir  (Ctrl+C para terminar)
+[19:56:38] zona3: [nodo virtual] pierde la conexión
+[19:56:42] zona1: NORMAL -> ALERTA
+[19:56:43] zona2: NORMAL -> ALERTA
+[19:56:44] zona3: nodo OFFLINE (Last Will simulado tras 6 s de silencio)
+[19:56:48] zona3: SIN DATOS (10 s sin lecturas)
+[19:56:58] zona3: [nodo virtual] se reconecta
+[19:56:58] zona3: CONEXIÓN RESTABLECIDA, vuelven los datos
+[19:57:00] zona1: ALERTA -> ALARMA
+[19:57:00] zona1: reglas ordenan 'abrir' al aspersor (en cola para el nodo virtual)
+[19:57:00] zona1: aspersor ABIERTO
+[19:57:04] zona1: ALARMA -> ALERTA
+[19:57:07] zona2: ALERTA -> NORMAL
+[19:57:11] zona1: ALERTA -> NORMAL
+[19:57:11] zona1: reglas ordenan 'cerrar' al aspersor (en cola para el nodo virtual)
+[19:57:11] zona1: aspersor CERRADO
+[19:57:12] zona1: NORMAL -> ALERTA
+[19:57:13] zona1: ALERTA -> ALARMA
+[19:57:13] zona1: reglas ordenan 'abrir' al aspersor (en cola para el nodo virtual)
+[19:57:13] zona1: aspersor ABIERTO
+[19:57:17] zona1: ALARMA -> ALERTA
+[19:57:24] zona1: ALERTA -> NORMAL
+[19:57:24] zona1: reglas ordenan 'cerrar' al aspersor (en cola para el nodo virtual)
+[19:57:24] zona1: aspersor CERRADO
+[19:57:25] zona1: NORMAL -> ALERTA
+[19:57:26] zona1: ALERTA -> ALARMA
+[19:57:26] zona1: reglas ordenan 'abrir' al aspersor (en cola para el nodo virtual)
+[19:57:26] zona1: aspersor ABIERTO
+[19:57:29] zona1: ALARMA -> ALERTA

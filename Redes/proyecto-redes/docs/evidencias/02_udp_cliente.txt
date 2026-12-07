@@ -1,0 +1,41 @@
+Enviando lecturas UDP de zona1 a 127.0.0.1:5005 (Ctrl+C para detener)
+seq=   1 T= 25.8 °C  retenido (llegará desordenado)
+seq=   2 T= 26.1 °C  enviado (duplicado) + liberado el retenido
+seq=   3 T= 25.7 °C  enviado
+seq=   4 T= 26.1 °C  enviado
+seq=   5 T= 25.8 °C  enviado
+seq=   6 T= 25.7 °C  enviado
+seq=   7 T= 25.8 °C  enviado
+seq=   8 T= 25.8 °C  PERDIDO (simulado)
+seq=   9 T= 26.2 °C  retenido (llegará desordenado)
+seq=  10 T= 26.3 °C  enviado + liberado el retenido
+seq=  11 T= 25.8 °C  retenido (llegará desordenado)
+seq=  12 T= 26.3 °C  enviado + liberado el retenido
+seq=  13 T= 26.1 °C  enviado
+seq=  14 T= 25.8 °C  retenido (llegará desordenado)
+seq=  15 T= 26.0 °C  enviado + liberado el retenido
+seq=  16 T= 25.8 °C  enviado
+seq=  17 T= 25.9 °C  enviado
+seq=  18 T= 26.3 °C  PERDIDO (simulado)
+seq=  19 T= 26.2 °C  enviado
+seq=  20 T= 26.0 °C  retenido (llegará desordenado)
+seq=  21 T= 26.0 °C  enviado + liberado el retenido
+seq=  22 T= 26.1 °C  PERDIDO (simulado)
+seq=  23 T= 26.1 °C  enviado
+seq=  24 T= 26.0 °C  enviado
+seq=  25 T= 26.1 °C  enviado (duplicado)
+seq=  26 T= 26.3 °C  enviado (duplicado)
+seq=  27 T= 26.2 °C  enviado
+seq=  28 T= 26.2 °C  PERDIDO (simulado)
+seq=  29 T= 25.9 °C  PERDIDO (simulado)
+seq=  30 T= 26.1 °C  enviado
+seq=  31 T= 25.9 °C  enviado
+seq=  32 T= 26.1 °C  retenido (llegará desordenado)
+seq=  33 T= 25.8 °C  enviado (duplicado) + liberado el retenido
+seq=  34 T= 26.0 °C  enviado (duplicado)
+seq=  35 T= 26.2 °C  enviado
+seq=  36 T= 26.2 °C  enviado
+seq=  37 T= 26.3 °C  enviado
+seq=  38 T= 25.8 °C  retenido (llegará desordenado)
+seq=  39 T= 26.0 °C  enviado + liberado el retenido
+seq=  40 T= 26.1 °C  retenido (llegará desordenado)

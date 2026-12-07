@@ -1,0 +1,32 @@
+$ python verificar_red.py     # ANTES (sin regla)
+Verificando servidor central en 127.0.0.1
+  TCP   5006  ABIERTO   1 ms
+  UDP   5005  ABIERTO   0 ms
+  HTTP  8080  ABIERTO   HTTP 200
+
+$ iptables -A INPUT -i lo -p tcp --dport 5006 -j DROP   # bloquear TCP 5006
+regla agregada
+$ iptables -A INPUT -i lo -p udp --dport 5005 -j DROP
+
+$ iptables -L INPUT -n --line-numbers
+Chain INPUT (policy ACCEPT)
+num  target     prot opt source               destination         
+1    DROP       6    --  0.0.0.0/0            0.0.0.0/0            tcp dpt:5006
+2    DROP       17   --  0.0.0.0/0            0.0.0.0/0            udp dpt:5005
+
+$ python verificar_red.py     # DESPUES (puertos bloqueados)
+Verificando servidor central en 127.0.0.1
+  TCP   5006  BLOQUEADO  tiempo agotado (típico de un puerto bloqueado por cortafuegos)
+  UDP   5005  BLOQUEADO  sin respuesta en 3 s (UDP no avisa: puede estar bloqueado o caído)
+  HTTP  8080  ABIERTO   HTTP 200
+
+$ python cliente_tcp.py ping
+ERROR: tiempo agotado (5s): ¿puerto bloqueado por el cortafuegos?
+
+$ iptables -D INPUT ...  # abrir de nuevo
+
+$ python verificar_red.py     # REABIERTO
+Verificando servidor central en 127.0.0.1
+  TCP   5006  ABIERTO   1 ms
+  UDP   5005  ABIERTO   0 ms
+  HTTP  8080  ABIERTO   HTTP 200

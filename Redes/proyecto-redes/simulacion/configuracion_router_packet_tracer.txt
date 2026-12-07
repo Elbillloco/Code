@@ -1,0 +1,50 @@
+! Guía para armar la simulación en Cisco Packet Tracer (el archivo .pkt NO se generó automáticamente:
+! hay que construirlo en Packet Tracer con esta topología y estos comandos).
+!
+! Dispositivos: 1 Router (2911), 3 Switch (2960), 1 Access Point, 2 laptops/tablets como ESP32 (Wi-Fi),
+!               2 PC en subred B (servidor y puente), 2 PC en subred C (operador y laptop).
+! Cables: cobre directo router-switch y switch-PC. Wi-Fi en el AP para los nodos ESP32.
+!
+! ---------- Router ----------
+enable
+configure terminal
+hostname R-CENTRAL
+interface GigabitEthernet0/0
+ description Subred A - Sensores
+ ip address 192.168.10.1 255.255.255.192
+ ip access-group ACL-SENSORES in
+ no shutdown
+interface GigabitEthernet0/1
+ description Subred B - Servidores
+ ip address 192.168.20.1 255.255.255.192
+ no shutdown
+interface GigabitEthernet0/2
+ description Subred C - Clientes
+ ip address 192.168.30.1 255.255.255.224
+ ip access-group ACL-CLIENTES in
+ no shutdown
+!
+ip access-list extended ACL-SENSORES
+ permit tcp 192.168.10.0 0.0.0.63 host 192.168.20.10 eq 1883
+ permit icmp 192.168.10.0 0.0.0.63 any
+ deny ip any any
+ip access-list extended ACL-CLIENTES
+ permit tcp 192.168.30.0 0.0.0.31 host 192.168.20.10 eq 5006
+ permit tcp 192.168.30.0 0.0.0.31 host 192.168.20.10 eq 8080
+ permit icmp 192.168.30.0 0.0.0.31 any
+ deny ip any any
+end
+write memory
+!
+! ---------- Equipos (IP estática) ----------
+! ESP32 zona1:  192.168.10.11  máscara 255.255.255.192  gateway 192.168.10.1
+! ESP32 zona2:  192.168.10.12  máscara 255.255.255.192  gateway 192.168.10.1
+! Servidor:     192.168.20.10  máscara 255.255.255.192  gateway 192.168.20.1
+! Puente:       192.168.20.11  máscara 255.255.255.192  gateway 192.168.20.1
+! Operador:     192.168.30.10  máscara 255.255.255.224  gateway 192.168.30.1
+! Laptop:       192.168.30.11  máscara 255.255.255.224  gateway 192.168.30.1
+!
+! ---------- Pruebas de conectividad ----------
+! Desde Operador:  ping 192.168.20.10  (debe responder)   | ping 192.168.10.11 (debe fallar por la ACL)
+! Desde ESP32:     ping 192.168.20.10  (debe responder)   | ping 192.168.30.10 (debe fallar por la ACL)
+! Desde Operador:  navegador http://192.168.20.10:8080  (Web Browser de Packet Tracer)

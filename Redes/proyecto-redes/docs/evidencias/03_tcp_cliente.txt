@@ -1,0 +1,53 @@
+$ python cliente_tcp.py ping
+{
+  "ok": true,
+  "pong": true
+}
+$ python cliente_tcp.py estado
+{
+  "ok": true,
+  "datos": {
+    "zona1": {
+      "temperatura": 26.0,
+      "humedad": 55.8,
+      "ultima_lectura": "2026-12-06 19:40:59",
+      "seq": 40,
+      "origen": "127.0.0.1:52323"
+    }
+  }
+}
+$ python cliente_tcp.py historial --zona zona1 -n 3
+{
+  "ok": true,
+  "datos": [
+    {
+      "id": 32,
+      "fecha": "2026-12-06 19:40:59",
+      "zona": "zona1",
+      "temperatura": 25.8,
+      "humedad": 55.1,
+      "seq": 38,
+      "origen": "127.0.0.1:52323"
+    },
+    {
+      "id": 31,
+$ python cliente_tcp.py comando abrir --zona zona1 --token mala
+{
+  "ok": false,
+  "error": "token inválido"
+}
+$ python cliente_tcp.py comando abrir --zona zona1
+{
+  "ok": true,
+  "resultado": "registrado (sin broker)"
+}
+$ python cliente_tcp.py crudo {no-es-json
+{
+  "ok": false,
+  "error": "mensaje inválido: JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 2 (char 1)"
+}
+$ python cliente_tcp.py crudo {"op":"x"}
+{
+  "ok": false,
+  "error": "operación desconocida: 'x'"
+}

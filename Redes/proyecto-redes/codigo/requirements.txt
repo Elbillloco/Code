@@ -1,0 +1,5 @@
+paho-mqtt>=2.0
+esptool
+mpremote
+openpyxl>=3.1.0
+matplotlib>=3.7.0
